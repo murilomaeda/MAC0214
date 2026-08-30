@@ -39,6 +39,30 @@
 - 23/08/2026 - 5h - Simulado da [2024-2025 ICPC Brazil Subregional Programming Contest](https://codeforces.com/gym/105327)
 - 25/08/2026 - 5h - [Simulado teste do MOJ](https://ensaio-times-2026.moj.naquadah.com.br/contest/score/)
 - 28/08/2026 - 5h - [Simulado da 1° Maratona Nordestina](https://codeforces.com/gym/106667)
-- 29/08/2026 - 5h - [Fase Subregional da Maratona Brasileira de Programação](https://icpc-latam-br-fp-2026.moj.naquadah.com.br/contest/score/)
+- 29/08/2026 - 5h - [Fase Subregional da Maratona Brasileira de Programação](https://icpc-latam-br-fp-2026.moj.naquadah.com.br/contest/score/) - Time "Tung Tung Tung Six Seven".
 - 30/08/2026 - 1h - Upsolving da [Fase Subregional da Maratona Brasileira de Programação](https://icpc-latam-br-fp-2026.moj.naquadah.com.br/contest/score/)
   * [Porquinho-da-Índia](https://moj.naquadah.com.br/treino/problema/?id=mdp-br-fp-2026%23i-invations)
+ 
+### Setembro
+- 06/09/2026 - 2h - Exercícios Avulsos
+- 07/09/2026 - 2h - Estudo de Geometria - Básica (Convex Hull, Point in Polygon)
+- 14/09/2026 - 1h - Exercícios Avulsos
+- 16/09/2026 - 2h - Prática de Geometria - Básica (Convex Hull, Point in Polygon)
+- 18/09/2026 - 3h - Upsolving da [XIII Maratona Mineira de Programação](https://codeforces.com/gym/106552)
+- 19/09/2026 - 5h - Simulado em Time
+- 21/09/2026 - 1h - Upsolving da [2024-2025 ICPC Brazil Subregional Programming Contest](https://codeforces.com/gym/105327)
+- 22/09/2026 - 1h - Upsolving da [2024-2025 ICPC Brazil Subregional Programming Contest](https://codeforces.com/gym/105327)
+- 25/09/2026 - 3h - Upsolving do [Simulado teste do MOJ](https://ensaio-times-2026.moj.naquadah.com.br/contest/score/) e da [Simulado da 1° Maratona Nordestina](https://codeforces.com/gym/106667).
+- 26/09/2026 - 5h - Simulado em Time
+
+### Outubro
+
+- 03/10/2026 - 5h - Simulado em Time
+- 17/10/2026 - 5h - Simulado em Time
+- 24/10/2026 - 5h - Simulado em Time
+- 31/10/2026 - 5h - Simulado em Time
+### Novembro
+
+- 07/11/2026 - 5h - Simulado em Time
+- 14/11/2026 - 5h - Simulado em Time
+- 28/11/2026 - 5h - Simulado em Time
