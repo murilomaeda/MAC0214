@@ -57,11 +57,13 @@
 
 ### Outubro
 
-- 03/10/2026 - 5h - Simulado em Time
-- 17/10/2026 - 5h - Simulado em Time
-- 24/10/2026 - 5h - Simulado em Time
-- 31/10/2026 - 5h - Simulado em Time
+- 17/10/2026 - 5h - Simulado da [XIII Maratona Mineira de Programação](https://codeforces.com/group/YgJmumGtHD/contest/106552)
+- 25/10/2026 - 1h - Exercício Avulso:
+  * [Skibidus and Rizz](https://codeforces.com/contest/2065/problem/E)
+- 26/10/2026 - 2h - Estudo de Combinatória - [Binomiais](https://cp-algorithms.com/combinatorics/binomial-coefficients.html) [Inclusão-Exclusão avançado](https://cp-algorithms.com/combinatorics/inclusion-exclusion.html)
+  * [Binomial Coefficients](https://cses.fi/problemset/task/1079)  
 ### Novembro
+- 01/11/2026 - 5h - Simulado da [2021-2022 ICPC Northwestern European Regional Programming Contest](https://codeforces.com/gym/104064)
 
 - 07/11/2026 - 5h - Simulado em Time
 - 14/11/2026 - 5h - Simulado em Time
