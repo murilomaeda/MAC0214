@@ -2,6 +2,8 @@
 ### Repositório com códigos dos problemas/simulados que eu fizer. Contém também as datas e breve descrição das atividades que serão feitas.
 
 ### Agosto
+- 01/08/2026 - 1h - Exercício Avulso:
+  * [Game With Multiset](https://codeforces.com/contest/1913/problem/C)
 - 02/08/2026 - 5h - Simulado [2024-2025 ICPC Latin American Regional Programming Contest](https://codeforces.com/gym/105505)
 - 03/08/2026 - 1h - Exercícios Avulsos:
   * [Colorful Table](https://codeforces.com/problemset/problem/1870/C)
@@ -30,8 +32,9 @@
   * [Matching Arrays](https://codeforces.com/contest/1902/problem/D)
   * [Idiot First Search](https://codeforces.com/contest/2195/problem/E)
 - 16/08/2026 - 5h - Simulado da [XIII Maratona Mineira de Programação](https://codeforces.com/gym/106552):
-- 17/08/2026 - 4h - Contest [Codeforces Round 1117 (Div. 2)](https://codeforces.com/contest/2257), Upsolving [USPTryOuts 2026](https://codeforces.com/gym/106636):
+- 17/08/2026 - 6h - Contest [Codeforces Round 1117 (Div. 2)](https://codeforces.com/contest/2257), Upsolving [USPTryOuts 2026](https://codeforces.com/gym/106636), Upsolving [XIII Maratona Mineira de Programação](https://codeforces.com/gym/106552):
   * [Shelter Network](https://codeforces.com/gym/106636/problem/F)
+  * [Loading the Dish Rack](https://codeforces.com/gym/106552/problem/L)
 - 18/08/2026 - 1h - Exercício Avulso:
   * [Everything Nim](https://codeforces.com/contest/1965/problem/A)
 - 21/08/2026 - 2h - Upsolving do [Codeforces Round 1117 (Div. 2)](https://codeforces.com/contest/2257):
@@ -45,8 +48,9 @@
   * [Porquinho-da-Índia](https://moj.naquadah.com.br/treino/problema/?id=mdp-br-fp-2026%23i-invations)
  
 ### Outubro
-
-- 17/10/2026 - 5h - Simulado da [XIII Maratona Mineira de Programação](https://codeforces.com/group/YgJmumGtHD/contest/106552)
+- 02/10/2026 - 1h - Exercício Avulso:
+  * [Hen Hackers](https://codeforces.com/gym/102620/problem/L)
+- 17/10/2026 - 5h - Simulado da [XI Maratona Mineira de Programação](https://codeforces.com/group/YgJmumGtHD/contest/106552)
 - 19/10/2026 - 2h - Estudo de [Segment Tree](codeforces.com/edu/course/2/lesson/4/1)
   * [Segment Tree for the Minimum](https://codeforces.com/edu/course/2/lesson/4/1/practice/contest/273169/problem/B)
 - 25/10/2026 - 1h - Exercício Avulso:
