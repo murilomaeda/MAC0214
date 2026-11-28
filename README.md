@@ -47,6 +47,12 @@
 - 30/08/2026 - 2h - Upsolving da [Fase Subregional da Maratona Brasileira de Programação](https://icpc-latam-br-fp-2026.moj.naquadah.com.br/contest/score/)
   * [Porquinho-da-Índia](https://moj.naquadah.com.br/treino/problema/?id=mdp-br-fp-2026%23i-invations)
  
+### Setembro
+- 10/09/2026 - 3h -  Estudo de [Centroid Decomposition](https://cp-algorithms.com/graph/centroid_decomposition.html)
+  * [Finding a Centroid](https://cses.fi/problemset/task/2079)
+- 12/09/2026 - 2h - Estudo de [Centroid Decomposition](https://cp-algorithms.com/graph/centroid_decomposition.html)
+  * [Fixed-Length Paths I](https://cses.fi/problemset/task/2080)
+ 
 ### Outubro
 - 02/10/2026 - 1h - Exercício Avulso:
   * [Hen Hackers](https://codeforces.com/gym/102620/problem/L)
@@ -55,11 +61,23 @@
   * [Segment Tree for the Minimum](https://codeforces.com/edu/course/2/lesson/4/1/practice/contest/273169/problem/B)
 - 22/10/2026 - 2h - Estudo de [Segment Tree de Kadane](https://codeforces.com/edu/course/2/lesson/4/2)
   * [GSS3](https://www.spoj.com/problems/GSS3/)
-- 25/10/2026 - 1h - Exercício Avulso:
+- 23/10/2026 - 2h - Estudo de [Lazy Propagation](https://cp-algorithms.com/data_structures/segment_tree.html)
+  * [MULTQ3](https://www.spoj.com/problems/MULTQ3/)
+- 24/10/2026 - 4h - Estudo de [Lazy Propagation]((https://cp-algorithms.com/data_structures/segment_tree.html))
+  * [HORRIBLE](https://www.spoj.com/problems/HORRIBLE/)
+  * [SEGQRSS](https://www.spoj.com/problems/SEGSQRSS/)
+- 25/10/2026 - 3h - Exercício Avulso e Estudo de [Lazy Propagation]((https://cp-algorithms.com/data_structures/segment_tree.html)):
   * [Skibidus and Rizz](https://codeforces.com/contest/2065/problem/E)
+  * [GSS4](https://www.spoj.com/problems/GSS4/)
 - 26/10/2026 - 2h - Estudo de Combinatória - [Binomiais](https://cp-algorithms.com/combinatorics/binomial-coefficients.html) [Inclusão-Exclusão avançado](https://cp-algorithms.com/combinatorics/inclusion-exclusion.html)
   * [Binomial Coefficients](https://cses.fi/problemset/task/1079)  
 ### Novembro
 - 01/11/2026 - 5h - Simulado da [2021-2022 ICPC Northwestern European Regional Programming Contest](https://codeforces.com/gym/104064)
 - 20/11/2026 - 5h - Simulado da [The 2026 ICPC Latin America Regional Finals](https://moj.naquadah.com.br/treino/virtual/?c=icpc-latam-finals-2026#placar)
+- 24/10/2026 - 2h - Estudo de [Lazy Propagation]((https://cp-algorithms.com/data_structures/segment_tree.html))
+  * [Polynomial Queries](https://cses.fi/problemset/task/1736/)
+- 25/11/2026 - 2h - Estudo de [Seg Esparsa](https://cp-algorithms.com/data_structures/segment_tree.html)
+  * [ORDERSET](https://www.spoj.com/problems/ORDERSET/)
 - 27/11/2026 - 2h - Upsolving da [The 2026 ICPC Latin America Regional Finals](https://moj.naquadah.com.br/treino/virtual/?c=icpc-latam-finals-2026#placar)
+- 28/11/2026 - 2h - Estudo de [Centroid Decomposition](https://cp-algorithms.com/graph/centroid_decomposition.html)
+  * [Fixed-Length Paths II](https://cses.fi/problemset/task/2081/)
