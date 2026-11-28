@@ -74,7 +74,7 @@
 ### Novembro
 - 01/11/2026 - 5h - Simulado da [2021-2022 ICPC Northwestern European Regional Programming Contest](https://codeforces.com/gym/104064)
 - 20/11/2026 - 5h - Simulado da [The 2026 ICPC Latin America Regional Finals](https://moj.naquadah.com.br/treino/virtual/?c=icpc-latam-finals-2026#placar)
-- 24/10/2026 - 2h - Estudo de [Lazy Propagation]((https://cp-algorithms.com/data_structures/segment_tree.html))
+- 24/11/2026 - 2h - Estudo de [Lazy Propagation]((https://cp-algorithms.com/data_structures/segment_tree.html))
   * [Polynomial Queries](https://cses.fi/problemset/task/1736/)
 - 25/11/2026 - 2h - Estudo de [Seg Esparsa](https://cp-algorithms.com/data_structures/segment_tree.html)
   * [ORDERSET](https://www.spoj.com/problems/ORDERSET/)
