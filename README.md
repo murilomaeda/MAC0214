@@ -63,10 +63,10 @@
   * [GSS3](https://www.spoj.com/problems/GSS3/)
 - 23/10/2026 - 2h - Estudo de [Lazy Propagation](https://cp-algorithms.com/data_structures/segment_tree.html)
   * [MULTQ3](https://www.spoj.com/problems/MULTQ3/)
-- 24/10/2026 - 4h - Estudo de [Lazy Propagation]((https://cp-algorithms.com/data_structures/segment_tree.html))
+- 24/10/2026 - 4h - Estudo de [Lazy Propagation](https://cp-algorithms.com/data_structures/segment_tree.html)
   * [HORRIBLE](https://www.spoj.com/problems/HORRIBLE/)
-  * [SEGQRSS](https://www.spoj.com/problems/SEGSQRSS/)
-- 25/10/2026 - 3h - Exercício Avulso e Estudo de [Lazy Propagation]((https://cp-algorithms.com/data_structures/segment_tree.html)):
+  * [SEGSQRSS](https://www.spoj.com/problems/SEGSQRSS/)
+- 25/10/2026 - 3h - Exercício Avulso e Estudo de [Lazy Propagation](https://cp-algorithms.com/data_structures/segment_tree.html):
   * [Skibidus and Rizz](https://codeforces.com/contest/2065/problem/E)
   * [GSS4](https://www.spoj.com/problems/GSS4/)
 - 26/10/2026 - 2h - Estudo de Combinatória - [Binomiais](https://cp-algorithms.com/combinatorics/binomial-coefficients.html) [Inclusão-Exclusão avançado](https://cp-algorithms.com/combinatorics/inclusion-exclusion.html)
@@ -74,7 +74,7 @@
 ### Novembro
 - 01/11/2026 - 5h - Simulado da [2021-2022 ICPC Northwestern European Regional Programming Contest](https://codeforces.com/gym/104064)
 - 20/11/2026 - 5h - Simulado da [The 2026 ICPC Latin America Regional Finals](https://moj.naquadah.com.br/treino/virtual/?c=icpc-latam-finals-2026#placar)
-- 24/11/2026 - 2h - Estudo de [Lazy Propagation]((https://cp-algorithms.com/data_structures/segment_tree.html))
+- 24/11/2026 - 2h - Estudo de [Lazy Propagation](https://cp-algorithms.com/data_structures/segment_tree.html)
   * [Polynomial Queries](https://cses.fi/problemset/task/1736/)
 - 25/11/2026 - 2h - Estudo de [Seg Esparsa](https://cp-algorithms.com/data_structures/segment_tree.html)
   * [ORDERSET](https://www.spoj.com/problems/ORDERSET/)
